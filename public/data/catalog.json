@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:41:06.236Z",
+  "generatedAt": "2026-12-15T02:40:19.034Z",
   "source": "https://go-shoot.github.io/x/products/?blade.CX.main=Ar",
   "summary": {
     "total": 337,
@@ -1226,7 +1226,6 @@
         "blade": [
           "sta",
           "right",
-          "BX",
           "expand"
         ],
         "bladeMain": [],
@@ -1328,7 +1327,6 @@
         "blade": [
           "sta",
           "right",
-          "BX",
           "expand"
         ],
         "bladeMain": [],
@@ -1916,8 +1914,8 @@
         "blade": [
           "def",
           "right",
-          "UX",
-          "fused"
+          "fused",
+          "bbb"
         ],
         "bladeMain": [],
         "ratchet": [],
@@ -5681,7 +5679,6 @@
         "blade": [
           "bal",
           "right",
-          "UX",
           "fused"
         ],
         "bladeMain": [],
@@ -37106,6 +37103,26 @@
   "parts": {
     "blade": [
       {
+        "code": "CyEy",
+        "names": {
+          "jap": "サイクロプスアイ",
+          "eng": "CyclopsEye",
+          "chi": ""
+        },
+        "attr": [
+          "sta",
+          "right",
+          "expand"
+        ],
+        "stat": 34.5,
+        "rawStat": [
+          34.5,
+          490
+        ],
+        "desc": "",
+        "image": "https://go-shoot.github.io/x/img/blade/CyEy.png"
+      },
+      {
         "code": "HrSh",
         "names": {
           "jap": "ホルスシャッター",
@@ -37115,7 +37132,6 @@
         "attr": [
           "sta",
           "right",
-          "BX",
           "expand"
         ],
         "stat": 33,
@@ -37136,8 +37152,8 @@
         "attr": [
           "def",
           "right",
-          "UX",
-          "fused"
+          "fused",
+          "bbb"
         ],
         "stat": 45.5,
         "rawStat": [
@@ -37201,7 +37217,6 @@
         "attr": [
           "bal",
           "right",
-          "UX",
           "fused"
         ],
         "stat": 42.5,
@@ -38474,27 +38489,6 @@
         ],
         "desc": "(HN tent.)",
         "image": "https://go-shoot.github.io/x/img/blade/JgCl.png"
-      },
-      {
-        "code": "CyEy",
-        "names": {
-          "jap": "サイクロプスアイ",
-          "eng": "CyclopsEye",
-          "chi": ""
-        },
-        "attr": [
-          "sta",
-          "right",
-          "BX",
-          "expand"
-        ],
-        "stat": 34.5,
-        "rawStat": [
-          34.5,
-          490
-        ],
-        "desc": "(7-55FB tent.)",
-        "image": "https://go-shoot.github.io/x/img/blade/CyEy.png"
       },
       {
         "code": "CrCl",
