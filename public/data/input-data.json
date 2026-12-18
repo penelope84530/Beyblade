@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:34:07.581Z",
+  "generatedAt": "2026-12-18T02:33:58.854Z",
   "sources": {
     "forum1117": {
       "url": "https://forum.gamer.com.tw/C.php?bsn=2696&snA=1117",
@@ -4482,11 +4482,11 @@
       "line": "BX",
       "names": {
         "eng": "OrochiCluster 6-60 LF",
-        "chi": "OrCl 6-60 LF",
+        "chi": "大蛇匯集 6-60 LF",
         "jap": "オロチクラスタ"
       },
       "formalName": "OrochiCluster 6-60 LF",
-      "formalAlias": "OrCl 6-60 LF",
+      "formalAlias": "大蛇匯集 6-60 LF",
       "parts": {
         "blade": "OrCl",
         "ratchet": "6-60",
@@ -4499,7 +4499,7 @@
         "BXC1501",
         "BXC15 01",
         "BXC15-01",
-        "OrCl 6-60 LF",
+        "大蛇匯集 6-60 LF",
         "OrochiCluster 6-60 LF",
         "オロチクラスタ",
         "OrCl",
@@ -5820,11 +5820,11 @@
       "line": "BX",
       "names": {
         "eng": "SamuraiSteel 5-70 GF",
-        "chi": "SmSt 5-70 GF",
+        "chi": "武士鋼鐵 5-70 GF",
         "jap": "サムライスチール"
       },
       "formalName": "SamuraiSteel 5-70 GF",
-      "formalAlias": "SmSt 5-70 GF",
+      "formalAlias": "武士鋼鐵 5-70 GF",
       "parts": {
         "blade": "SmSt",
         "ratchet": "5-70",
@@ -5837,7 +5837,7 @@
         "BXC1101",
         "BXC11 01",
         "BXC11-01",
-        "SmSt 5-70 GF",
+        "武士鋼鐵 5-70 GF",
         "SamuraiSteel 5-70 GF",
         "サムライスチール",
         "SmSt",
@@ -7265,11 +7265,11 @@
       "line": "BX",
       "names": {
         "eng": "CrocoCrunch 2-60 Quake",
-        "chi": "CrCr 2-60 Q",
+        "chi": "鱷魚粉碎 2-60 Q",
         "jap": "クロコクランチ"
       },
       "formalName": "CrocoCrunch 2-60 Quake",
-      "formalAlias": "CrCr 2-60 Q",
+      "formalAlias": "鱷魚粉碎 2-60 Q",
       "parts": {
         "blade": "CrCr",
         "ratchet": "2-60",
@@ -7282,7 +7282,7 @@
         "BXC0701",
         "BXC07 01",
         "BXC07-01",
-        "CrCr 2-60 Q",
+        "鱷魚粉碎 2-60 Q",
         "CrocoCrunch 2-60 Quake",
         "クロコクランチ",
         "CrCr",
@@ -7970,11 +7970,11 @@
       "line": "BX",
       "names": {
         "eng": "ShinobiKnife 4-60 LF",
-        "chi": "忍者刺刀 4-60 LF",
+        "chi": "忍者匕首 忍者刺刀 4-60 LF",
         "jap": "シノビナイフ"
       },
       "formalName": "ShinobiKnife 4-60 LF",
-      "formalAlias": "忍者刺刀 4-60 LF",
+      "formalAlias": "忍者匕首 忍者刺刀 4-60 LF",
       "parts": {
         "blade": "ShKn",
         "ratchet": "4-60",
@@ -7987,7 +7987,7 @@
         "BXG1601",
         "BXG16 01",
         "BXG16-01",
-        "忍者刺刀 4-60 LF",
+        "忍者匕首 忍者刺刀 4-60 LF",
         "ShinobiKnife 4-60 LF",
         "シノビナイフ",
         "ShKn",

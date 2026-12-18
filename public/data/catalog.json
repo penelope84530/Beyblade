@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:34:05.119Z",
+  "generatedAt": "2026-12-18T02:33:56.703Z",
   "source": "https://go-shoot.github.io/x/products/?blade.CX.main=Ar",
   "summary": {
     "total": 340,
@@ -15002,18 +15002,18 @@
       "meta": {},
       "names": {
         "eng": "OrochiCluster 6-60 LF",
-        "chi": "OrCl 6-60 LF",
+        "chi": "大蛇匯集 6-60 LF",
         "jap": "オロチクラスタ"
       },
       "formalName": "OrochiCluster 6-60 LF",
-      "formalAlias": "OrCl 6-60 LF",
+      "formalAlias": "大蛇匯集 6-60 LF",
       "searchTokens": [
         "BXC-15",
         "OrCl 6-60 LF",
         "OrCl",
         "OrochiCluster 6-60 LF",
         "オロチクラスタ",
-        "OrCl 6-60 LF"
+        "大蛇匯集 6-60 LF"
       ],
       "images": {
         "blade": "https://go-shoot.github.io/x/img/blade/OrCl.png",
@@ -19639,18 +19639,18 @@
       "meta": {},
       "names": {
         "eng": "SamuraiSteel 5-70 GF",
-        "chi": "SmSt 5-70 GF",
+        "chi": "武士鋼鐵 5-70 GF",
         "jap": "サムライスチール"
       },
       "formalName": "SamuraiSteel 5-70 GF",
-      "formalAlias": "SmSt 5-70 GF",
+      "formalAlias": "武士鋼鐵 5-70 GF",
       "searchTokens": [
         "BXC-11",
         "SmSt 5-70 GF",
         "SmSt",
         "SamuraiSteel 5-70 GF",
         "サムライスチール",
-        "SmSt 5-70 GF"
+        "武士鋼鐵 5-70 GF"
       ],
       "images": {
         "blade": "https://go-shoot.github.io/x/img/blade/SmSt.png",
@@ -24501,18 +24501,18 @@
       "meta": {},
       "names": {
         "eng": "CrocoCrunch 2-60 Quake",
-        "chi": "CrCr 2-60 Q",
+        "chi": "鱷魚粉碎 2-60 Q",
         "jap": "クロコクランチ"
       },
       "formalName": "CrocoCrunch 2-60 Quake",
-      "formalAlias": "CrCr 2-60 Q",
+      "formalAlias": "鱷魚粉碎 2-60 Q",
       "searchTokens": [
         "BXC-07",
         "CrCr 2-60 Q",
         "CrCr",
         "CrocoCrunch 2-60 Quake",
         "クロコクランチ",
-        "CrCr 2-60 Q"
+        "鱷魚粉碎 2-60 Q"
       ],
       "images": {
         "blade": "https://go-shoot.github.io/x/img/blade/CrCr.png",
@@ -26608,18 +26608,18 @@
       "meta": {},
       "names": {
         "eng": "ShinobiKnife 4-60 LF",
-        "chi": "忍者刺刀 4-60 LF",
+        "chi": "忍者匕首 忍者刺刀 4-60 LF",
         "jap": "シノビナイフ"
       },
       "formalName": "ShinobiKnife 4-60 LF",
-      "formalAlias": "忍者刺刀 4-60 LF",
+      "formalAlias": "忍者匕首 忍者刺刀 4-60 LF",
       "searchTokens": [
         "BXG-16",
         "ShKn 4-60 LF",
         "ShKn",
         "ShinobiKnife 4-60 LF",
         "シノビナイフ",
-        "忍者刺刀 4-60 LF"
+        "忍者匕首 忍者刺刀 4-60 LF"
       ],
       "images": {
         "blade": "https://go-shoot.github.io/x/img/blade/ShKn.png",
@@ -37675,7 +37675,7 @@
         "names": {
           "jap": "オロチクラスタ",
           "eng": "OrochiCluster",
-          "chi": ""
+          "chi": "大蛇匯集"
         },
         "attr": [
           "att",
@@ -38607,7 +38607,7 @@
         "names": {
           "jap": "シノビナイフ",
           "eng": "ShinobiKnife",
-          "chi": "忍者刺刀"
+          "chi": "忍者匕首 忍者刺刀"
         },
         "attr": [
           "def",
@@ -38626,7 +38626,7 @@
         "names": {
           "jap": "サムライスチール",
           "eng": "SamuraiSteel",
-          "chi": ""
+          "chi": "武士鋼鐵"
         },
         "attr": [
           "bal",
@@ -38702,7 +38702,7 @@
         "names": {
           "jap": "クロコクランチ",
           "eng": "CrocoCrunch",
-          "chi": ""
+          "chi": "鱷魚粉碎"
         },
         "attr": [
           "att",
