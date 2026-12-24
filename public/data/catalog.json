@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:34:05.692Z",
+  "generatedAt": "2026-12-24T02:34:26.975Z",
   "source": "https://go-shoot.github.io/x/products/?blade.CX.main=Ar",
   "summary": {
     "total": 340,
@@ -2224,18 +2224,18 @@
       "meta": {},
       "names": {
         "eng": "CyclopsEye 7-55 FB",
-        "chi": "CyEy 7-55 FB",
+        "chi": "獨眼魔瞳 獨眼巨人 7-55 FB",
         "jap": "サイクロプスアイ"
       },
       "formalName": "CyclopsEye 7-55 FB",
-      "formalAlias": "CyEy 7-55 FB",
+      "formalAlias": "獨眼魔瞳 獨眼巨人 7-55 FB",
       "searchTokens": [
         "BXG-72",
         "CyEy 7-55 FB",
         "CyEy",
         "CyclopsEye 7-55 FB",
         "サイクロプスアイ",
-        "CyEy 7-55 FB"
+        "獨眼魔瞳 獨眼巨人 7-55 FB"
       ],
       "images": {
         "blade": "https://go-shoot.github.io/x/img/blade/CyEy.png",
@@ -37449,7 +37449,7 @@
         "names": {
           "jap": "サイクロプスアイ",
           "eng": "CyclopsEye",
-          "chi": ""
+          "chi": "獨眼魔瞳 獨眼巨人"
         },
         "attr": [
           "sta",
@@ -37461,7 +37461,7 @@
           34.5,
           490
         ],
-        "desc": "",
+        "desc": "金屬連接至中央能提高剛性；重量集中在外側兩點，以提高離心力的橢圓設計。",
         "image": "https://go-shoot.github.io/x/img/blade/CyEy.png"
       },
       {
