@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:34:30.882Z",
+  "generatedAt": "2026-12-26T02:33:50.070Z",
   "sources": {
     "forum1117": {
       "url": "https://forum.gamer.com.tw/C.php?bsn=2696&snA=1117",
@@ -441,11 +441,11 @@
       "line": "BX",
       "names": {
         "eng": "HorusShatter 3-85 MO",
-        "chi": "HrSh 3-85 MO",
+        "chi": "神隼破滅 荷魯斯/碎擊 3-85 MO",
         "jap": "ホルスシャッター"
       },
       "formalName": "HorusShatter 3-85 MO",
-      "formalAlias": "HrSh 3-85 MO",
+      "formalAlias": "神隼破滅 荷魯斯/碎擊 3-85 MO",
       "parts": {
         "blade": "HrSh",
         "ratchet": "3-85",
@@ -459,7 +459,7 @@
         "BX5501",
         "BX55 01",
         "BX55-01",
-        "HrSh 3-85 MO",
+        "神隼破滅 荷魯斯/碎擊 3-85 MO",
         "HorusShatter 3-85 MO",
         "ホルスシャッター",
         "HrSh",
@@ -475,11 +475,11 @@
       "line": "BX",
       "names": {
         "eng": "HorusShatter 1-60 BS",
-        "chi": "HrSh 1-60 BS",
+        "chi": "神隼破滅 荷魯斯/碎擊 1-60 BS",
         "jap": "ホルスシャッター"
       },
       "formalName": "HorusShatter 1-60 BS",
-      "formalAlias": "HrSh 1-60 BS",
+      "formalAlias": "神隼破滅 荷魯斯/碎擊 1-60 BS",
       "parts": {
         "blade": "HrSh",
         "ratchet": "1-60",
@@ -493,7 +493,7 @@
         "BX5502",
         "BX55 02",
         "BX55-02",
-        "HrSh 1-60 BS",
+        "神隼破滅 荷魯斯/碎擊 1-60 BS",
         "HorusShatter 1-60 BS",
         "ホルスシャッター",
         "HrSh",
@@ -644,12 +644,12 @@
       "variantNo": "01",
       "line": "UX",
       "names": {
-        "eng": "VanishLucifer WW",
-        "chi": "VnLc WW",
+        "eng": "Vanish\\Lucifer WW",
+        "chi": "滅絕\\魔神 幻滅\\路西法 WW",
         "jap": "バニッシュルシファー"
       },
-      "formalName": "VanishLucifer WW",
-      "formalAlias": "VnLc WW",
+      "formalName": "Vanish\\Lucifer WW",
+      "formalAlias": "滅絕\\魔神 幻滅\\路西法 WW",
       "parts": {
         "blade": "VnLc",
         "ratchet": "WW",
@@ -662,8 +662,8 @@
         "UX2201",
         "UX22 01",
         "UX22-01",
-        "VnLc WW",
-        "VanishLucifer WW",
+        "滅絕\\魔神 幻滅\\路西法 WW",
+        "Vanish\\Lucifer WW",
         "バニッシュルシファー",
         "VnLc",
         "WW"

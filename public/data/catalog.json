@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:34:28.410Z",
+  "generatedAt": "2026-12-26T02:33:47.692Z",
   "source": "https://go-shoot.github.io/x/products/?blade.CX.main=Ar",
   "summary": {
     "total": 340,
@@ -1340,18 +1340,18 @@
       "meta": {},
       "names": {
         "eng": "HorusShatter 3-85 MO",
-        "chi": "HrSh 3-85 MO",
+        "chi": "神隼破滅 荷魯斯/碎擊 3-85 MO",
         "jap": "ホルスシャッター"
       },
       "formalName": "HorusShatter 3-85 MO",
-      "formalAlias": "HrSh 3-85 MO",
+      "formalAlias": "神隼破滅 荷魯斯/碎擊 3-85 MO",
       "searchTokens": [
         "BX-55",
         "HrSh 3-85 MO",
         "HrSh",
         "HorusShatter 3-85 MO",
         "ホルスシャッター",
-        "HrSh 3-85 MO",
+        "神隼破滅 荷魯斯/碎擊 3-85 MO",
         "BX-55-01",
         "BX5501",
         "BX55-01",
@@ -1442,18 +1442,18 @@
       "meta": {},
       "names": {
         "eng": "HorusShatter 1-60 BS",
-        "chi": "HrSh 1-60 BS",
+        "chi": "神隼破滅 荷魯斯/碎擊 1-60 BS",
         "jap": "ホルスシャッター"
       },
       "formalName": "HorusShatter 1-60 BS",
-      "formalAlias": "HrSh 1-60 BS",
+      "formalAlias": "神隼破滅 荷魯斯/碎擊 1-60 BS",
       "searchTokens": [
         "BX-55",
         "HrSh 1-60 BS",
         "HrSh",
         "HorusShatter 1-60 BS",
         "ホルスシャッター",
-        "HrSh 1-60 BS",
+        "神隼破滅 荷魯斯/碎擊 1-60 BS",
         "BX-55-02",
         "BX5502",
         "BX55-02",
@@ -2033,19 +2033,19 @@
       "videoId": "IqTMFvKGnlY",
       "meta": {},
       "names": {
-        "eng": "VanishLucifer WW",
-        "chi": "VnLc WW",
+        "eng": "Vanish\\Lucifer WW",
+        "chi": "滅絕\\魔神 幻滅\\路西法 WW",
         "jap": "バニッシュルシファー"
       },
-      "formalName": "VanishLucifer WW",
-      "formalAlias": "VnLc WW",
+      "formalName": "Vanish\\Lucifer WW",
+      "formalAlias": "滅絕\\魔神 幻滅\\路西法 WW",
       "searchTokens": [
         "UX-22",
         "VnLc = WW",
         "VnLc",
-        "VanishLucifer WW",
+        "Vanish\\Lucifer WW",
         "バニッシュルシファー",
-        "VnLc WW"
+        "滅絕\\魔神 幻滅\\路西法 WW"
       ],
       "images": {
         "blade": "https://go-shoot.github.io/x/img/blade/VnLc.png",
@@ -2192,7 +2192,7 @@
       "normalizedVariantCode": "BXG72",
       "normalizedCode": "BXG72",
       "line": "BX",
-      "productType": "B H",
+      "productType": "B",
       "comboRaw": "CyEy 7-55 FB",
       "bladeCode": "CyEy",
       "ratchetCode": "7-55",
@@ -37471,7 +37471,7 @@
         "names": {
           "jap": "ホルスシャッター",
           "eng": "HorusShatter",
-          "chi": ""
+          "chi": "神隼破滅 荷魯斯/碎擊"
         },
         "attr": [
           "sta",
@@ -37490,8 +37490,8 @@
         "code": "VnLc",
         "names": {
           "jap": "バニッシュルシファー",
-          "eng": "VanishLucifer",
-          "chi": ""
+          "eng": "Vanish\\Lucifer",
+          "chi": "滅絕\\魔神 幻滅\\路西法"
         },
         "attr": [
           "def",
