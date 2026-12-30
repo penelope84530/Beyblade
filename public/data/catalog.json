@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:47:50.464Z",
+  "generatedAt": "2026-12-30T02:34:54.676Z",
   "source": "https://go-shoot.github.io/x/products/?blade.CX.main=Ar",
   "summary": {
     "total": 340,
@@ -1378,9 +1378,9 @@
         "bit": []
       },
       "stats": {
-        "blade": 33,
+        "blade": 32.5,
         "bladeRaw": [
-          33,
+          32.5,
           484
         ],
         "bladeMain": null,
@@ -1390,9 +1390,9 @@
           4.5,
           390
         ],
-        "bit": null,
+        "bit": 3,
         "bitRaw": [
-          null,
+          3,
           134
         ],
         "bitMobility": 134
@@ -1478,9 +1478,9 @@
         "bit": []
       },
       "stats": {
-        "blade": 33,
+        "blade": 32.5,
         "bladeRaw": [
-          33,
+          32.5,
           484
         ],
         "bladeMain": null,
@@ -1982,9 +1982,9 @@
           4.5,
           400
         ],
-        "bit": null,
+        "bit": 3,
         "bitRaw": [
-          null,
+          3,
           134
         ],
         "bitMobility": 134
@@ -2226,18 +2226,18 @@
       "meta": {},
       "names": {
         "eng": "CyclopsEye 7-55 FB",
-        "chi": "獨眼魔瞳 獨眼巨人 7-55 FB",
+        "chi": "獨眼魔瞳 巨人邪眼 7-55 FB",
         "jap": "サイクロプスアイ"
       },
       "formalName": "CyclopsEye 7-55 FB",
-      "formalAlias": "獨眼魔瞳 獨眼巨人 7-55 FB",
+      "formalAlias": "獨眼魔瞳 巨人邪眼 7-55 FB",
       "searchTokens": [
         "BXG-72",
         "CyEy 7-55 FB",
         "CyEy",
         "CyclopsEye 7-55 FB",
         "サイクロプスアイ",
-        "獨眼魔瞳 獨眼巨人 7-55 FB"
+        "獨眼魔瞳 巨人邪眼 7-55 FB"
       ],
       "images": {
         "blade": "https://go-shoot.github.io/x/img/blade/CyEy.png",
@@ -37451,7 +37451,7 @@
         "names": {
           "jap": "サイクロプスアイ",
           "eng": "CyclopsEye",
-          "chi": "獨眼魔瞳 獨眼巨人"
+          "chi": "獨眼魔瞳 巨人邪眼"
         },
         "attr": [
           "sta",
@@ -37478,9 +37478,9 @@
           "right",
           "expand"
         ],
-        "stat": 33,
+        "stat": 32.5,
         "rawStat": [
-          33,
+          32.5,
           484
         ],
         "desc": "金屬連接至中央能提高剛性；傘形狀的大型三枚刃擁有優良卸走的性能及離心力。",
@@ -38964,7 +38964,7 @@
           "chi": ""
         },
         "attr": [
-          "def",
+          "sta",
           "right",
           "BX"
         ],
@@ -41302,9 +41302,9 @@
           "chi": ""
         },
         "attr": [],
-        "stat": null,
+        "stat": 3,
         "rawStat": [
-          null,
+          3,
           134
         ],
         "desc": "具重量的半圓狀軸端提高持久性能。",
